@@ -20,8 +20,8 @@ public class FirstPersonMover : MonoBehaviour
 
     private void Start()
     {
-        Cursor.visible = false;
-        Cursor.lockState = CursorLockMode.Locked;
+        //Cursor.visible = false;
+        //Cursor.lockState = CursorLockMode.Locked;
     }
 
     private void Update()
@@ -36,11 +36,11 @@ public class FirstPersonMover : MonoBehaviour
                     + transform.right * moveInput.x;
         cc.SimpleMove(dir * moveSpeed);
 
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-        }
+        //if (Input.GetKeyDown(KeyCode.Escape))
+       // {
+         //   Cursor.lockState = CursorLockMode.None;
+         //   Cursor.visible = true;
+        //}
     }
 
     public void OnMove(InputValue value)
