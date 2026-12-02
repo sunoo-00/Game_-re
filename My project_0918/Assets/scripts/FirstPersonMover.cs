@@ -20,10 +20,8 @@ public class FirstPersonMover : MonoBehaviour
 
     private void Start()
     {
-        //Cursor.visible = false;
-        //Cursor.lockState = CursorLockMode.Locked;
+        Cursor.lockState = CursorLockMode.Locked;
     }
-
     private void Update()
     {
         if (!canMove) return;
@@ -35,12 +33,6 @@ public class FirstPersonMover : MonoBehaviour
         Vector3 dir = transform.forward * moveInput.y
                     + transform.right * moveInput.x;
         cc.SimpleMove(dir * moveSpeed);
-
-        //if (Input.GetKeyDown(KeyCode.Escape))
-       // {
-         //   Cursor.lockState = CursorLockMode.None;
-         //   Cursor.visible = true;
-        //}
     }
 
     public void OnMove(InputValue value)
@@ -50,5 +42,5 @@ public class FirstPersonMover : MonoBehaviour
     { lookInput = value.Get<Vector2>(); }
 
     public void OnAttack(InputValue value)
-    { Cursor.lockState = CursorLockMode.Locked; }
+    { if (canMove) Cursor.lockState = CursorLockMode.Locked; }
 }
