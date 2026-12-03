@@ -3122,7 +3122,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbf150693576d5c4cab344f262d8f77a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FirstPersonMover
-  moveSpeed: 25
+  moveSpeed: 30
   lookSpeed: 0.1
   cam: {fileID: 2134103035}
   canMove: 1
@@ -8897,7 +8897,7 @@ GameObject:
   - component: {fileID: 1963540412}
   - component: {fileID: 1963540411}
   - component: {fileID: 1963540410}
-  - component: {fileID: 1963540409}
+  - component: {fileID: 1963540415}
   - component: {fileID: 1963540414}
   m_Layer: 0
   m_Name: Zone_UI
@@ -8906,20 +8906,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1963540409
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1963540408}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8354b4c30a188dd47a85cba1f6cd976d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InteractZone
-  prompt: {fileID: 1515435339}
-  panel: {fileID: 1763631804}
 --- !u!65 &1963540410
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9026,6 +9012,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VisitZone
   counter: {fileID: 140254649}
+--- !u!114 &1963540415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1963540408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8354b4c30a188dd47a85cba1f6cd976d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractZone
+  prompt: {fileID: 1515435339}
+  panel: {fileID: 1963540408}
 --- !u!1 &1974354836
 GameObject:
   m_ObjectHideFlags: 0
