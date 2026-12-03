@@ -1852,7 +1852,6 @@ GameObject:
   m_Component:
   - component: {fileID: 357790566}
   - component: {fileID: 357790568}
-  - component: {fileID: 357790567}
   m_Layer: 0
   m_Name: Exhibit_w1_H
   m_TagString: Untagged
@@ -1877,20 +1876,6 @@ Transform:
   - {fileID: 1851962898}
   m_Father: {fileID: 1870480610}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!114 &357790567
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 357790565}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 0}
-  prompt: {fileID: 851751249}
 --- !u!65 &357790568
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1954,7 +1939,6 @@ GameObject:
   m_Component:
   - component: {fileID: 447576972}
   - component: {fileID: 447576974}
-  - component: {fileID: 447576973}
   m_Layer: 0
   m_Name: Exhibit_w2_F
   m_TagString: Untagged
@@ -1979,20 +1963,6 @@ Transform:
   - {fileID: 1693271618}
   m_Father: {fileID: 1870480610}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
---- !u!114 &447576973
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 447576971}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 0}
-  prompt: {fileID: 1693271617}
 --- !u!65 &447576974
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3124,8 +3094,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 845143448}
   - {fileID: 1641775069}
+  - {fileID: 845143448}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &840891962
@@ -3570,8 +3540,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 386606107}
   - {fileID: 1062479803}
+  - {fileID: 386606107}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &990201265
@@ -3945,7 +3915,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1090878162}
   - component: {fileID: 1090878164}
-  - component: {fileID: 1090878163}
   m_Layer: 0
   m_Name: Exhibit_w3_B
   m_TagString: Untagged
@@ -3970,20 +3939,6 @@ Transform:
   - {fileID: 2092266213}
   m_Father: {fileID: 1870480610}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
---- !u!114 &1090878163
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1090878161}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 0}
-  prompt: {fileID: 343734737}
 --- !u!65 &1090878164
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4116,6 +4071,7 @@ RectTransform:
   - {fileID: 538698648}
   - {fileID: 312750620}
   - {fileID: 2141417155}
+  - {fileID: 1189289708}
   m_Father: {fileID: 1969543367}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -4351,11 +4307,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1969543367}
+  m_Father: {fileID: 1152015401}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -235, y: 292}
+  m_AnchoredPosition: {x: -99.99997, y: 160}
   m_SizeDelta: {x: 200, y: 77.1795}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1189289709
@@ -4487,8 +4443,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 699848669}
   - {fileID: 1422714301}
+  - {fileID: 699848669}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!1 &1313368547
@@ -5820,7 +5776,7 @@ Transform:
   m_GameObject: {fileID: 1641775064}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -3.2, y: 0, z: 0}
   m_LocalScale: {x: 8.962508, y: 5.6863866, z: 9.025855}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6748,7 +6704,6 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1189289708}
   - {fileID: 1152015401}
   - {fileID: 2123167259}
   - {fileID: 1616282381}
