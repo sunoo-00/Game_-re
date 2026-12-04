@@ -11573,7 +11573,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -854, y: 404.7398}
+  m_AnchoredPosition: {x: -814, y: 414}
   m_SizeDelta: {x: 300, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &545025937
@@ -12087,6 +12087,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1446782241}
   panel: {fileID: 1123420483}
+  lockMove: 0
 --- !u!65 &583196824
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12194,6 +12195,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 343734737}
   panel: {fileID: 546594536}
+  lockMove: 0
 --- !u!114 &583196829
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12208,6 +12210,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 343734737}
   panel: {fileID: 126082214}
+  lockMove: 0
 --- !u!114 &583196830
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12222,6 +12225,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 343734737}
   panel: {fileID: 2092266210}
+  lockMove: 0
 --- !u!114 &583196831
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12980,6 +12984,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1446782241}
   panel: {fileID: 67407671}
+  lockMove: 0
 --- !u!65 &848757195
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -13087,6 +13092,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 851751249}
   panel: {fileID: 526788543}
+  lockMove: 0
 --- !u!114 &848757200
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13101,6 +13107,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 851751249}
   panel: {fileID: 1851962895}
+  lockMove: 0
 --- !u!114 &848757201
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13115,6 +13122,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 851751249}
   panel: {fileID: 546594536}
+  lockMove: 0
 --- !u!114 &848757202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13345,7 +13353,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 98.999985, y: -25.999987}
+  m_AnchoredPosition: {x: 103, y: -25.999987}
   m_SizeDelta: {x: 276.609, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &857774185
@@ -13433,7 +13441,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -333.6056, y: -10.999979}
+  m_AnchoredPosition: {x: -329.6056, y: -10.999979}
   m_SizeDelta: {x: 500, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &880031678
@@ -19200,6 +19208,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1446782241}
   panel: {fileID: 1887099052}
+  lockMove: 0
 --- !u!65 &1143123018
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -19292,6 +19301,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1693271617}
   panel: {fileID: 546594536}
+  lockMove: 0
 --- !u!114 &1143123022
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19306,6 +19316,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1693271617}
   panel: {fileID: 1140286158}
+  lockMove: 0
 --- !u!114 &1143123023
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19320,6 +19331,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1693271617}
   panel: {fileID: 840891962}
+  lockMove: 0
 --- !u!114 &1143123024
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19516,7 +19528,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.0000458, y: -162}
+  m_AnchoredPosition: {x: 2.999969, y: -162}
   m_SizeDelta: {x: 300, y: 70}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1248962633
@@ -20060,7 +20072,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.0000458, y: -256}
+  m_AnchoredPosition: {x: 2.999969, y: -256}
   m_SizeDelta: {x: 300, y: 70}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1380344541
@@ -20410,7 +20422,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -333.6056, y: 141.00002}
+  m_AnchoredPosition: {x: -329.6056, y: 141.00002}
   m_SizeDelta: {x: 500, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1430637397
@@ -20549,7 +20561,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 98.999954, y: 132}
+  m_AnchoredPosition: {x: 102.99997, y: 132}
   m_SizeDelta: {x: 276.609, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1434436224
@@ -20885,7 +20897,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1, y: 292}
+  m_AnchoredPosition: {x: 3, y: 292}
   m_SizeDelta: {x: 200, y: 77.1795}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1646347749
