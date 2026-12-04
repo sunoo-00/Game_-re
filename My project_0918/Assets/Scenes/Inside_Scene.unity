@@ -2214,6 +2214,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1515435339}
   panel: {fileID: 1195581583}
+  lockMove: 1
 --- !u!1 &294813331
 GameObject:
   m_ObjectHideFlags: 0
@@ -2949,9 +2950,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SceneZone
   prompt: {fileID: 1515435339}
   sceneName: outside
-  door: {fileID: 1719850224}
-  openAngle: -90
-  openSound: {fileID: 0}
 --- !u!65 &514711645
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6650,6 +6648,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1515435339}
   panel: {fileID: 1024401873}
+  lockMove: 1
 --- !u!65 &1539089953
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8754,7 +8753,7 @@ MonoBehaviour:
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_renderer: {fileID: 1912332880}
   m_maskType: 0
 --- !u!23 &1912332880
@@ -8993,8 +8992,8 @@ Transform:
   m_GameObject: {fileID: 1963540408}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -134.66995, y: 73.88, z: -203.74005}
-  m_LocalScale: {x: 17.579275, y: 12.635994, z: 16.75628}
+  m_LocalPosition: {x: -134.66995, y: 68.73, z: -203.74005}
+  m_LocalScale: {x: 17.579275, y: 21.472345, z: 16.75628}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -9025,7 +9024,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
   prompt: {fileID: 1515435339}
-  panel: {fileID: 1963540408}
+  panel: {fileID: 1763631804}
+  lockMove: 1
 --- !u!1 &1974354836
 GameObject:
   m_ObjectHideFlags: 0
@@ -9734,5 +9734,5 @@ SceneRoots:
   - {fileID: 1539089956}
   - {fileID: 1963540413}
   - {fileID: 1923971649}
-  - {fileID: 1719850224}
   - {fileID: 514711648}
+  - {fileID: 1719850224}

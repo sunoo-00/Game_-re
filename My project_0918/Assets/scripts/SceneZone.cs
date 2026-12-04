@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
- 
+
 public class SceneZone : MonoBehaviour
 {
     public GameObject prompt;       // PRESS E 글자
@@ -11,17 +11,17 @@ public class SceneZone : MonoBehaviour
     private bool playerNear;
     private bool opening;
     private float angle;
- 
-    private void Start()
-    {   GetComponent<MeshRenderer>().enabled = false;   }
 
-  private void OnTriggerEnter(Collider other)
+    private void Start()
+    { GetComponent<MeshRenderer>().enabled = false; }
+
+    private void OnTriggerEnter(Collider other)
     {
         if (!other.CompareTag("Player")) return;
         playerNear = true;
         prompt.SetActive(true);
     }
- 
+
     private void OnTriggerExit(Collider other)
     {
         if (!other.CompareTag("Player")) return;
@@ -29,7 +29,7 @@ public class SceneZone : MonoBehaviour
         prompt.SetActive(false);
     }
 
-   private void Update()
+    private void Update()
     {
         if (playerNear && !opening && Keyboard.current.eKey.wasPressedThisFrame)
         {
@@ -38,7 +38,7 @@ public class SceneZone : MonoBehaviour
         }
         if (!opening) return;
         prompt.SetActive(false);
- if (door != null && Mathf.Abs(angle) < Mathf.Abs(openAngle))
+        if (door != null && Mathf.Abs(angle) < Mathf.Abs(openAngle))
         {
             float step = openAngle * Time.deltaTime;   // 1초에 다 열림
             door.Rotate(0f, step, 0f);
