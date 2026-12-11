@@ -14099,9 +14099,9 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1646347748}
   - {fileID: 1434436223}
   - {fileID: 857774184}
+  - {fileID: 1646347748}
   - {fileID: 1430637396}
   - {fileID: 880031677}
   - {fileID: 1248962632}
@@ -14163,7 +14163,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7001b361fdee6de40a4aa0815b4c80ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameMenu
-  menu: {fileID: 1646347747}
+  menu: {fileID: 1086970197}
   volumeSlider: {fileID: 1434436224}
   lookSlider: {fileID: 857774185}
   mover: {fileID: 34215594}
