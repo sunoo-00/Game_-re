@@ -1,24 +1,61 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class VisitCounter : MonoBehaviour
 {
-    public int total = 8;          // 작품 Zone 의 개수
-    public GameObject reward;      // 다 보면 켜질 것
-    private int seen = 0;          // 지금까지 본 개수
+    public int total = 2;
+    public GameObject reward;
+
+    private int seen = 0;
     private TMP_Text label;
 
     private void Start()
     {
         label = GetComponent<TMP_Text>();
+
         label.text = "관람 0 / " + total;
+
         reward.SetActive(false);
     }
 
     public void Add()
     {
-        seen = seen + 1;
+        seen++;
+
         label.text = "관람 " + seen + " / " + total;
-        if (seen >= total) reward.SetActive(true);
+
+        if (seen >= total)
+        {
+            reward.SetActive(true);
+            label.text = "Complete!";
+
+            CompleteScene();
+        }
+    }
+
+    private void CompleteScene()
+    {
+        string sceneName = SceneManager.GetActiveScene().name;
+
+        PlayerPrefs.SetInt(sceneName + "_Complete", 1);
+        PlayerPrefs.Save();
+
+        CheckAllComplete();
+    }
+
+    private void CheckAllComplete()
+    {
+        bool Inside_SceneComplete =
+            PlayerPrefs.GetInt("Inside_Scene_Complete", 0) == 1;
+
+        bool outside_SceneComplete =
+            PlayerPrefs.GetInt("outside_Scene_Complete", 0) == 1;
+
+        if (Inside_SceneComplete && outside_SceneComplete)
+        {
+            PlayerPrefs.SetInt("DoorUnlocked", 1);
+            PlayerPrefs.Save();
+        }
     }
 }
