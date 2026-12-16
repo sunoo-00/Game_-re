@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class FirstPersonMover : MonoBehaviour
 {
     public float moveSpeed = 4f;      // 초당 이동 거리 (m)
-    public float lookSpeed = 0.1f;    // 마우스 1픽셀당 회전 각도
+    public float lookSpeed = 0.05f;    // 마우스 1픽셀당 회전 각도
     public Transform cam;             // Main Camera
     public bool canMove = true;
 
