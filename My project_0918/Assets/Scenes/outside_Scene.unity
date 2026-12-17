@@ -6332,7 +6332,6 @@ GameObject:
   m_Component:
   - component: {fileID: 357790566}
   - component: {fileID: 357790568}
-  - component: {fileID: 357790567}
   m_Layer: 0
   m_Name: Exhibit_w1_H
   m_TagString: Untagged
@@ -6360,20 +6359,6 @@ Transform:
   - {fileID: 1851962898}
   m_Father: {fileID: 1870480610}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!114 &357790567
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 357790565}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 0}
-  prompt: {fileID: 851751249}
 --- !u!65 &357790568
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6542,7 +6527,6 @@ GameObject:
   m_Component:
   - component: {fileID: 447576972}
   - component: {fileID: 447576974}
-  - component: {fileID: 447576973}
   m_Layer: 0
   m_Name: Exhibit_w2_F
   m_TagString: Untagged
@@ -6570,20 +6554,6 @@ Transform:
   - {fileID: 840891965}
   m_Father: {fileID: 1870480610}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
---- !u!114 &447576973
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 447576971}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 0}
-  prompt: {fileID: 1693271617}
 --- !u!65 &447576974
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -14245,7 +14215,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1090878162}
   - component: {fileID: 1090878164}
-  - component: {fileID: 1090878163}
   m_Layer: 0
   m_Name: Exhibit_w3_B
   m_TagString: Untagged
@@ -14273,20 +14242,6 @@ Transform:
   - {fileID: 2092266213}
   m_Father: {fileID: 1870480610}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
---- !u!114 &1090878163
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1090878161}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 0}
-  prompt: {fileID: 343734737}
 --- !u!65 &1090878164
 BoxCollider:
   m_ObjectHideFlags: 0
