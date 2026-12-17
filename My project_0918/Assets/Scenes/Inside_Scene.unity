@@ -2446,43 +2446,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.04990557
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.5044414
+      value: -0.55
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.5609531
+      value: -3.59
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.9997613
+      value: -0.9999653
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.020223375
+      value: 0.000971721
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.0043183244
+      value: 0.004466903
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.0070556407
+      value: -0.0069625257
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 2.321
+      value: -0.108
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
+      value: -0.513
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 360.799
+      value: 360.798
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 9cb65cb9c60454c41a12742457135bef, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -2781,7 +2781,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8354b4c30a188dd47a85cba1f6cd976d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
-  prompt: {fileID: 0}
+  prompt: {fileID: 54355214}
   panel: {fileID: 484921315}
   lockMove: 0
 --- !u!1 &465353010
@@ -6691,7 +6691,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8354b4c30a188dd47a85cba1f6cd976d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
-  prompt: {fileID: 0}
+  prompt: {fileID: 54355214}
   panel: {fileID: 484921315}
   lockMove: 0
 --- !u!1 &1542653751
@@ -7832,7 +7832,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1789799600}
   - component: {fileID: 1789799602}
-  - component: {fileID: 1789799601}
   - component: {fileID: 1789799603}
   m_Layer: 0
   m_Name: Exhibit_w3_UI
@@ -7861,20 +7860,6 @@ Transform:
   - {fileID: 623749524}
   m_Father: {fileID: 1239581805}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
---- !u!114 &1789799601
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1789799599}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 1763631804}
-  prompt: {fileID: 54355214}
 --- !u!65 &1789799602
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8157,7 +8142,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1885398911}
   - component: {fileID: 1885398913}
-  - component: {fileID: 1885398914}
   - component: {fileID: 1885398915}
   m_Layer: 0
   m_Name: Exhibit_w1_F
@@ -8207,20 +8191,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2, y: 2, z: 10}
   m_Center: {x: 52.4, y: -48.7, z: 71.19}
---- !u!114 &1885398914
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1885398910}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9917ba3abdbda4fb90cd1eecd5cd24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Exhibit
-  panel: {fileID: 1195581583}
-  prompt: {fileID: 1515435339}
 --- !u!114 &1885398915
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8749,7 +8719,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8354b4c30a188dd47a85cba1f6cd976d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
-  prompt: {fileID: 0}
+  prompt: {fileID: 54355214}
   panel: {fileID: 484921315}
   lockMove: 0
 --- !u!1 &1974354836

@@ -9107,7 +9107,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7fc0774d503ffcd428368ee95e6629b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OutDoorUnlock
-  notice_board: {fileID: 0}
+  notice_board: {fileID: 1274838041}
 --- !u!1 &909623707 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 28c0aac8b38122f478cb7f4aa17bb64c, type: 3}
@@ -9125,7 +9125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7fc0774d503ffcd428368ee95e6629b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OutDoorUnlock
-  notice_board: {fileID: 0}
+  notice_board: {fileID: 909623707}
 --- !u!4 &909623711 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 28c0aac8b38122f478cb7f4aa17bb64c, type: 3}
@@ -15442,6 +15442,11 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &1274838041 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 5ebedb689ee6aa9468dad9a911ddcf33, type: 3}
+  m_PrefabInstance: {fileID: 1968001591}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1313368547
 GameObject:
   m_ObjectHideFlags: 0
