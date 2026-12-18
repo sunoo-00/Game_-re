@@ -9770,7 +9770,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8354b4c30a188dd47a85cba1f6cd976d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractZone
-  prompt: {fileID: 0}
+  prompt: {fileID: 1515435339}
   panel: {fileID: 465353010}
   lockMove: 0
 --- !u!1 &2134103034
